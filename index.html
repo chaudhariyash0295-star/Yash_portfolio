@@ -1,142 +1,255 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yash Chaudhari - Portfolio</title>
+
+    <title>Yash Chaudhari | Personal Portfolio</title>
+
+    <meta name="description"
+          content="Personal portfolio of Yash Chaudhari, BCA student and web developer.">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- Header Section -->
-    <header>
-        <h1>Yash Chaudhari</h1>
-        <p>BCA Student | Web Developer</p>
+    <header class="header">
 
-        <nav>
-            <a href="#about">About</a> |
-            <a href="#skills">Skills</a> |
-            <a href="#projects">Projects</a> |
-            <a href="#education">Education</a> |
-            <a href="#contact">Contact</a>
-        </nav>
+        <div class="navbar">
+
+            <a href="#home" class="logo">
+                Yash<span>.</span>
+            </a>
+
+            <nav aria-label="Main navigation">
+
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+
+            </nav>
+
+        </div>
+
     </header>
 
     <main>
 
-        <!-- About Me Section -->
-        <section id="about">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
 
-            <h2>About Me</h2>
+            <div class="hero-content">
 
-            <img src="Yash photo.jpeg"
-                 alt="Profile photo of Yash Chaudhari"
-                 width="200"
-                 height="200"
-                 style="border-radius: 50%; object-fit: cover;">
+                <span class="hero-badge">
+                    BCA Student
+                </span>
 
-            <article>
+                <h1>
+                    Hi, I'm <span>Yash Chaudhari</span>
+                </h1>
 
-                <h3>Hello, I'm Yash Chaudhari</h3>
+                <h2>Web Developer &amp; Tech Enthusiast</h2>
 
                 <p>
-                    I am a Bachelor of Computer Applications (BCA)
-                    student with a strong interest in technology,
-                    web development, and data analytics.
+                    Passionate about web development,
+                    modern technologies, data analytics,
+                    and building practical digital solutions.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn primary-btn">
+                        View Projects
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Contact Me
+                    </a>
+
+                </div>
+
+                <a href="https://github.com/chaudharyyash0295-star"
+                   class="github-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit My GitHub ↗
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="Yash photo.jpeg"
+                     alt="Profile photo of Yash Chaudhari"
+                     width="300"
+                     height="300">
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about" class="section">
+
+            <h2 class="section-title">About Me</h2>
+
+            <article class="about-card">
+
+                <h3>My Introduction</h3>
+
+                <p>
+                    I am a Bachelor of Computer Applications
+                    (BCA) student with a strong interest in
+                    technology, web development, and data analytics.
                 </p>
 
                 <p>
-                    I enjoy learning new technologies, developing
-                    practical applications, and solving real-world
-                    problems through programming.
+                    I enjoy learning new technologies,
+                    developing practical applications,
+                    and solving real-world problems
+                    through programming.
                 </p>
 
                 <p>
-                    I have developed a hackathon management system
-                    using React.js, Vite, and PostgreSQL, which
-                    helped me gain practical experience in web
-                    development and database management.
+                    I have developed a Hackathon Management
+                    System using React.js, Vite, and PostgreSQL.
+                    This project helped me gain practical
+                    experience in web development and
+                    database management.
                 </p>
 
                 <p>
-                    I am continuously improving my technical skills
-                    and exploring new opportunities in the IT field.
+                    My goal is to become a skilled full-stack
+                    web developer and build innovative
+                    applications that solve real-world problems.
                 </p>
 
             </article>
 
         </section>
 
-        <hr>
 
         <!-- Skills Section -->
-        <section id="skills">
+        <section id="skills" class="section">
 
-            <h2>My Skills</h2>
+            <h2 class="section-title">Technical Skills</h2>
 
-            <article>
+            <p class="section-description">
+                Technologies and tools I work with.
+            </p>
 
-                <h3>Technical Skills</h3>
+            <div class="skills-grid">
 
-                <ul>
-                    <li>HTML5</li>
-                    <li>CSS3</li>
-                    <li>JavaScript</li>
-                    <li>React.js</li>
-                    <li>Vite</li>
-                    <li>Python</li>
-                    <li>SQL</li>
-                    <li>PostgreSQL</li>
-                    <li>Git and GitHub</li>
-                </ul>
+                <article class="skill-card">
+                    <h3>HTML5</h3>
+                </article>
 
-            </article>
+                <article class="skill-card">
+                    <h3>CSS3</h3>
+                </article>
+
+                <article class="skill-card">
+                    <h3>JavaScript</h3>
+                </article>
+
+                <article class="skill-card">
+                    <h3>React.js</h3>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Vite</h3>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Python</h3>
+                </article>
+
+                <article class="skill-card">
+                    <h3>SQL</h3>
+                </article>
+
+                <article class="skill-card">
+                    <h3>PostgreSQL</h3>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Git &amp; GitHub</h3>
+                </article>
+
+            </div>
 
         </section>
 
-        <hr>
 
         <!-- Projects Section -->
-        <section id="projects">
+        <section id="projects" class="section">
 
-            <h2>My Projects</h2>
+            <h2 class="section-title">Featured Projects</h2>
 
-            <article>
+            <p class="section-description">
+                My practical development work.
+            </p>
 
-                <h3>Hackathon Management System</h3>
+            <div class="projects-grid">
 
-                <p>
-                    A college hackathon management system
-                    developed using React.js, Vite,
-                    and PostgreSQL.
-                </p>
+                <article class="project-card">
 
-                <p>
-                    The system helps manage hackathon
-                    registrations, participants, teams,
-                    and event information.
-                </p>
+                    <span class="project-badge">
+                        Web Application
+                    </span>
 
-                <p>
-                    <strong>Technologies Used:</strong>
-                    React.js, Vite, PostgreSQL
-                </p>
+                    <h3>Hackathon Management System</h3>
 
-            </article>
+                    <p>
+                        A college project developed to manage
+                        hackathon registrations, participants,
+                        teams, and event information.
+                    </p>
+
+                    <h4>Technologies Used</h4>
+
+                    <div class="tech-stack">
+
+                        <span>React.js</span>
+                        <span>Vite</span>
+                        <span>PostgreSQL</span>
+
+                    </div>
+
+                </article>
+
+            </div>
 
         </section>
 
-        <hr>
 
         <!-- Education Section -->
-        <section id="education">
+        <section id="education" class="section">
 
-            <h2>My Education</h2>
+            <h2 class="section-title">Education</h2>
 
-            <article>
+            <article class="education-card">
 
-                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <h3>
+                    Bachelor of Computer Applications (BCA)
+                </h3>
 
                 <p>
                     <strong>College:</strong>
@@ -153,63 +266,66 @@
                 </p>
 
                 <p>
-                    <strong>Status:</strong> Currently Pursuing
+                    <strong>Status:</strong>
+                    Currently Pursuing
                 </p>
 
             </article>
 
         </section>
 
-        <hr>
 
         <!-- Contact Section -->
-        <section id="contact">
+        <section id="contact" class="section">
 
-            <h2>Contact Me</h2>
+            <h2 class="section-title">Contact Me</h2>
 
-            <p>
-                If you have any questions or want to
-                collaborate on a project, feel free
-                to contact me.
+            <p class="section-description">
+                Have a project idea or want to collaborate?
+                Feel free to contact me.
             </p>
 
-            <form action="#" method="post">
+            <form class="contact-form" action="#" method="post">
 
-                <label for="name">Name:</label>
-                <br>
+                <div class="form-group">
 
-                <input type="text"
-                       id="name"
-                       name="name"
-                       placeholder="Enter your name"
-                       required>
+                    <label for="name">Full Name</label>
 
-                <br><br>
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your full name"
+                           required>
 
-                <label for="email">Email:</label>
-                <br>
+                </div>
 
-                <input type="email"
-                       id="email"
-                       name="email"
-                       placeholder="Enter your email"
-                       required>
+                <div class="form-group">
 
-                <br><br>
+                    <label for="email">Email Address</label>
 
-                <label for="message">Message:</label>
-                <br>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email address"
+                           required>
 
-                <textarea id="message"
-                          name="message"
-                          rows="5"
-                          cols="30"
-                          placeholder="Enter your message"
-                          required></textarea>
+                </div>
 
-                <br><br>
+                <div class="form-group">
 
-                <button type="submit">Submit</button>
+                    <label for="message">Message</label>
+
+                    <textarea id="message"
+                              name="message"
+                              rows="5"
+                              placeholder="Write your message here"
+                              required></textarea>
+
+                </div>
+
+                <button type="submit" class="btn primary-btn">
+                    Send Message
+                </button>
 
             </form>
 
@@ -217,16 +333,29 @@
 
     </main>
 
+
     <!-- Footer Section -->
-    <footer>
+    <footer class="footer">
 
-        <hr>
+        <h3>Yash Chaudhari</h3>
 
-        <p>&copy; 2026 Yash Chaudhari</p>
+        <p>BCA Student | Web Developer</p>
 
-        <p>All Rights Reserved.</p>
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 Yash Chaudhari. All Rights Reserved.
+        </p>
 
     </footer>
 
 </body>
+
 </html>
