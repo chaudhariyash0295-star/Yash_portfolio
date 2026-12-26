@@ -606,3 +606,85 @@ textarea {
         transition: none !important;
     }
 }
+/* Menu and Theme Buttons */
+#menu-toggle {
+    display: none;
+}
+
+#menu-toggle,
+#theme-toggle {
+    background: #0369a1;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 8px;
+    font-family: inherit;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background: #0f172a;
+    color: #f1f5f9;
+}
+
+.dark-mode section {
+    background: #1e293b;
+    color: #f1f5f9;
+}
+
+.dark-mode h2 {
+    color: #38bdf8;
+}
+
+.dark-mode .skills-grid article,
+.dark-mode .projects-grid article {
+    background: #334155;
+    color: #f1f5f9;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+    background: #334155;
+    color: white;
+}
+
+/* Validation Messages */
+.error {
+    color: #dc2626;
+    font-size: 13px;
+}
+
+.dark-mode .error {
+    color: #fca5a5;
+}
+
+#success-message {
+    color: #16a34a;
+    font-weight: 600;
+}
+
+.dark-mode #success-message {
+    color: #86efac;
+}
+
+/* Mobile Menu */
+@media (max-width: 599px) {
+    #menu-toggle {
+        display: inline-block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        width: 100%;
+    }
+}

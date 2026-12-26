@@ -33,6 +33,13 @@
             <a href="#home" class="logo">
                 Yash<span>.</span>
             </a>
+            <button id="menu-toggle" aria-expanded="false">
+    ☰ Menu
+</button>
+
+<button id="theme-toggle">
+    🌙 Dark Mode
+</button>
 
             <nav aria-label="Main navigation">
 
@@ -285,50 +292,29 @@
                 Feel free to contact me.
             </p>
 
-            <form class="contact-form" action="#" method="post">
+            <form id="contact-form" novalidate>
 
-                <div class="form-group">
+    <label for="name">Name:</label>
+    <input type="text" id="name"
+           placeholder="Enter your name" required>
+    <small id="name-error" class="error"></small>
 
-                    <label for="name">Full Name</label>
+    <label for="email">Email:</label>
+    <input type="email" id="email"
+           placeholder="Enter your email" required>
+    <small id="email-error" class="error"></small>
 
-                    <input type="text"
-                           id="name"
-                           name="name"
-                           placeholder="Enter your full name"
-                           required>
+    <label for="message">Message:</label>
+    <textarea id="message" rows="5"
+              placeholder="Enter your message"
+              required></textarea>
+    <small id="message-error" class="error"></small>
 
-                </div>
+    <button type="submit">Submit</button>
 
-                <div class="form-group">
+    <p id="success-message" role="status"></p>
 
-                    <label for="email">Email Address</label>
-
-                    <input type="email"
-                           id="email"
-                           name="email"
-                           placeholder="Enter your email address"
-                           required>
-
-                </div>
-
-                <div class="form-group">
-
-                    <label for="message">Message</label>
-
-                    <textarea id="message"
-                              name="message"
-                              rows="5"
-                              placeholder="Write your message here"
-                              required></textarea>
-
-                </div>
-
-                <button type="submit" class="btn primary-btn">
-                    Send Message
-                </button>
-
-            </form>
-
+</form>
         </section>
 
     </main>
@@ -355,7 +341,7 @@
         </p>
 
     </footer>
-
+<script src="script.js"></script>
 </body>
 
 </html>
